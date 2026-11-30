@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root {
+  --hunar-primary: #111827;
+  --hunar-accent: #fbbf24;
+  --hunar-bg: #ffffff;
+  --hunar-success: #16a34a;
+}
+
+body {
+  background-color: var(--hunar-bg);
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Ensure Leaflet map tiles and markers render crisply without clipping */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}

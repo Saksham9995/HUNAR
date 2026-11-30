@@ -1,0 +1,42 @@
+{
+  "name": "hunar",
+  "version": "1.0.0",
+  "description": "Hunar - Your Neighbour, On Demand. Mobile-first on-demand home services platform.",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/server/index.ts",
+    "build": "next build",
+    "start": "set NODE_ENV=production&& tsx src/server/index.ts",
+    "seed": "tsx src/server/seed.ts",
+    "seed:reset": "tsx src/server/seed.ts --force",
+    "seed:supabase": "tsx src/server/supabase-seed.ts",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "jspdf": "^3.0.4",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.554.0",
+    "next": "^15.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.1.17",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
